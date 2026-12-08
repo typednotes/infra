@@ -10,6 +10,8 @@ been exercised; this file is what changed and when.
 
 ## [Unreleased]
 
+- Pin Linen to its [5.4.0 release commit](https://github.com/typednotes/linen/tree/v5.4.0).
+
 Pending in `linen` — none changed from here, because a linen session was
 active on 2026-09-29:
 
