@@ -38,7 +38,7 @@ surprise.
 See [`docs/architecture.md`](https://github.com/typednotes/infra/blob/main/docs/architecture.md) for the full design and
 the portability rules.
 
-## What 0.24.3 covers
+## What 0.24.4 covers
 
 **New in 0.24.0: Kubernetes YAML and Helm charts, both ways** — `lake exe infra
 import kubernetes FILE` and `import helm CHART` write `kubernetesObject`
@@ -203,7 +203,7 @@ Add Infra and Linen to the generated `lakefile.toml`:
 [[require]]
 name = "infra"
 git = "https://github.com/typednotes/infra"
-rev = "v0.24.3"
+rev = "v0.24.4"
 
 [[require]]
 name = "linen"
