@@ -2,7 +2,7 @@ import Lake
 open System Lake DSL
 
 package infra where
-  version := v!"0.24.3"
+  version := v!"0.24.4"
   -- Metadata Reservoir (the Lake package index) surfaces on the package page.
   -- Reservoir indexes public Lean repos automatically — no submission — but it
   -- only shows what is declared here, and the repo link is all it can infer.
