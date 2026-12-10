@@ -61,7 +61,7 @@ private def requireInfra : String :=
 
 /-- The Linen revision written into a new project. Keep it in sync with the root Lake dependency. -/
 private def requireLinen : String :=
-  "require linen from git \"https://github.com/typednotes/linen\" @ \"27c84c20b99f7b87b01a86c203c36e4f42323cee\""
+  "require linen from git \"https://github.com/typednotes/linen\" @ \"15d2922b96e9538a74a0f8d18e03d5a8b03a7841\""
 
 /-- Compatibility flags for TOML projects that explicitly retain an older Infra dependency. -/
 private def linkFlags : String :=
