@@ -208,7 +208,7 @@ rev = "v0.24.4"
 [[require]]
 name = "linen"
 git = "https://github.com/typednotes/linen"
-rev = "27c84c20b99f7b87b01a86c203c36e4f42323cee"
+rev = "15d2922b96e9538a74a0f8d18e03d5a8b03a7841"
 ```
 
 Then:
@@ -243,7 +243,7 @@ version of `infra` you actually depend on. Delete the file when it stops being
 useful; nothing imports it.
 
 It also **converts `lakefile.toml` to `lakefile.lean`**, keeping the original
-as `lakefile.toml.replaced-by-infra`. New projects pin Linen 5.4.0 explicitly. The generated project
+as `lakefile.toml.replaced-by-infra`. New projects pin Linen 6.0.0 explicitly. The generated project
 gets native link configuration from its imports. Projects that retain a legacy
 Infra pin keep the old link flags. The converter reports unsupported TOML
 settings before it writes a replacement.
