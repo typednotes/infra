@@ -87,8 +87,8 @@ lean_exe «my-infra» where
   root := `Main
 ```
 
-> **Note.** `infra` links native code (SigV4, TLS, the OS keychain) through
-> Linen 5 supplies the native link configuration through the imported modules.
+> **Note.** Linen supplies the native link configuration for Infra’s imports,
+> including SigV4, TLS, and the OS keychain.
 
 Then `lake update` once to fetch the dependency.
 
