@@ -79,7 +79,7 @@ package «my-infra» where
 
 -- A tag, not `main`: the front end's shape is part of what your `Main.lean`
 -- is written against, and moving forward should be a deliberate edit.
-require infra from git "https://github.com/typednotes/infra" @ "v0.24.4"
+require infra from git "https://github.com/typednotes/infra" @ "v0.24.5"
 require linen from git "https://github.com/typednotes/linen" @ "6529956db08f4c0d43e92b03dad3fee27d947791"
 
 @[default_target]
