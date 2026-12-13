@@ -15,7 +15,7 @@ target is a compile error"
   -- Strict elaboration: every variable is bound explicitly. CI also builds
   -- with `--wfail`, so a warning (including `sorry`) fails the build.
 
-require linen from git "https://github.com/typednotes/linen" @ "15d2922b96e9538a74a0f8d18e03d5a8b03a7841"
+require linen from git "https://github.com/typednotes/linen" @ "6529956db08f4c0d43e92b03dad3fee27d947791"
 
 @[default_target]
 lean_lib Infra
