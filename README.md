@@ -273,6 +273,9 @@ automates implicit binders, which are still fully checked.
 
 ## Build this repository
 
+Use `./run.sh` for the local task menu or `./run.sh --help` for commands and
+defaults from [`run.toml`](run.toml).
+
 ```sh
 lake build --wfail     # strict: as CI, a warning fails the build
 lake exe infra check   # offline self-checks; no cloud, no credentials needed

@@ -1,0 +1,20 @@
+# Project tasks. Use single-line literal strings. Inline comments appear in help.
+[build]
+default = 'strict'
+strict = 'lake build --wfail' # Build Infra and its example executables.
+
+[test]
+default = 'offline'
+offline = 'lake exe infra check && lake test' # Offline self-checks and test driver.
+examples = 'lake exe scaleway-queue && lake exe paris-instances && lake exe cross-cloud && lake exe multi-region && lake exe serverless-sql-iam && lake exe postgres-migrations && lake exe kubernetes-postgres && lake exe private-services' # Run the same offline examples as CI.
+
+[examples]
+default = 'cross-cloud'
+cross-cloud = 'lake exe cross-cloud' # Offline cross-cloud plan.
+scaleway-queue = 'lake exe scaleway-queue' # Offline queue plan.
+paris-instances = 'lake exe paris-instances' # Offline instance plan.
+multi-region = 'lake exe multi-region' # Offline multi-region plan.
+serverless-sql-iam = 'lake exe serverless-sql-iam' # Offline SQL IAM plan.
+postgres-migrations = 'lake exe postgres-migrations' # Offline PostgreSQL migration plan.
+kubernetes-postgres = 'lake exe kubernetes-postgres' # Offline Kubernetes PostgreSQL plan.
+private-services = 'lake exe private-services' # Offline private services plan.
