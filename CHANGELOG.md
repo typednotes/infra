@@ -27,6 +27,12 @@ active on 2026-09-29:
   shortest representation that reads back as the same `Float`,
   `lossyNumbers` of every value is `[]` and the guard costs nothing.
 
+## [0.24.5] — 2026-12-14
+
+### Changed
+
+- Build Infra and scaffold new projects with [Linen 6.1.0](https://github.com/typednotes/linen/tree/v6.1.0).
+
 ## [0.24.4] — 2026-12-10
 
 ### Changed

@@ -52,7 +52,7 @@ namespace Infra.Cli.New
     line `init` appends when converting a `lakefile.toml`, and into what
     `scaffold` prints when it keeps a lakefile it did not write — one string,
     so those three cannot disagree. -/
-private def infraRev : String := "v0.24.4"
+private def infraRev : String := "v0.24.5"
 
 /-- The dependency line a consumer's `lakefile.lean` needs, pinned to
     `infraRev`. -/
@@ -61,7 +61,7 @@ private def requireInfra : String :=
 
 /-- The Linen revision written into a new project. Keep it in sync with the root Lake dependency. -/
 private def requireLinen : String :=
-  "require linen from git \"https://github.com/typednotes/linen\" @ \"15d2922b96e9538a74a0f8d18e03d5a8b03a7841\""
+  "require linen from git \"https://github.com/typednotes/linen\" @ \"6529956db08f4c0d43e92b03dad3fee27d947791\""
 
 /-- Compatibility flags for TOML projects that explicitly retain an older Infra dependency. -/
 private def linkFlags : String :=

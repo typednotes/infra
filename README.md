@@ -38,7 +38,7 @@ surprise.
 See [`docs/architecture.md`](https://github.com/typednotes/infra/blob/main/docs/architecture.md) for the full design and
 the portability rules.
 
-## What 0.24.4 covers
+## What 0.24.5 covers
 
 **New in 0.24.0: Kubernetes YAML and Helm charts, both ways** — `lake exe infra
 import kubernetes FILE` and `import helm CHART` write `kubernetesObject`
@@ -203,12 +203,12 @@ Add Infra and Linen to the generated `lakefile.toml`:
 [[require]]
 name = "infra"
 git = "https://github.com/typednotes/infra"
-rev = "v0.24.4"
+rev = "v0.24.5"
 
 [[require]]
 name = "linen"
 git = "https://github.com/typednotes/linen"
-rev = "15d2922b96e9538a74a0f8d18e03d5a8b03a7841"
+rev = "6529956db08f4c0d43e92b03dad3fee27d947791"
 ```
 
 Then:
@@ -243,7 +243,7 @@ version of `infra` you actually depend on. Delete the file when it stops being
 useful; nothing imports it.
 
 It also **converts `lakefile.toml` to `lakefile.lean`**, keeping the original
-as `lakefile.toml.replaced-by-infra`. New projects pin Linen 6.0.0 explicitly. The generated project
+as `lakefile.toml.replaced-by-infra`. New projects pin Linen 6.1.0 explicitly. The generated project
 gets native link configuration from its imports. Projects that retain a legacy
 Infra pin keep the old link flags. The converter reports unsupported TOML
 settings before it writes a replacement.
