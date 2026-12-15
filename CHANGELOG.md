@@ -10,6 +10,8 @@ been exercised; this file is what changed and when.
 
 ## [Unreleased]
 
+- Add a root `run.sh` menu with `run.toml` defaults for offline project tasks.
+
 Pending in `linen` — none changed from here, because a linen session was
 active on 2026-09-29:
 
